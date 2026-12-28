@@ -1,0 +1,15 @@
+{
+  "name": "clauseguard-ai",
+  "version": "1.0.0",
+  "description": "Smart Contract & Document Risk Analyzer with PII Masking and Hybrid AI/Rule Engine",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel --filter client --filter server dev",
+    "build": "pnpm --filter server build && pnpm --filter client build",
+    "test": "pnpm --filter server test",
+    "start": "pnpm --filter server start"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
